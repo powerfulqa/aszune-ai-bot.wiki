@@ -230,10 +230,6 @@ Feature requests are welcome! When suggesting a new feature, please provide:
 2. Why it would be useful to add this feature
 3. Examples of how the feature would be used
 
-## Community
-
-Join our Discord community for discussions and updates: [Aszune AI Community](https://discord.gg/your-invite-link)
-
 ---
 
 Thank you for contributing to the Aszune AI Bot project! Your efforts help make this bot better for everyone.
